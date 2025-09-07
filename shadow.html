@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Buttons Practice
+    </title>  
 <style>
   .uber-button{
     background-color: black;
@@ -7,12 +13,13 @@
     width:100px;
     cursor:pointer;
     border-radius:1px;
-    transition:background-color 0.5s;
     margin-right:15px;
+    margin-left:10px;
+    vertical-align: top;
   }
 
   .uber-button:hover{
-    background-color: rgba(0, 0, 0,0.5);
+    opacity:  0.6;
 
   }
 
@@ -24,20 +31,49 @@
     height: 35px;
     width:165px;
     cursor: pointer;
+    margin-right:20px;
+    transition:background-color 0.15s;
   }
   .cart-button:hover{
     background-color: rgba(255, 255, 0,0.6);
   }
+  .sign-up-button{
+    background-color:#2DA44E;
+    color:rgb(255, 255, 255);
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    padding-top: 8px;
+    padding-bottom:8px;
+    padding-left:20px;
+    padding-right:20px;
+    font-size: 16px;
+    box-shadow: 5px 10px 10px rgba(0,0,0,0.15);
+    transition:box-shadow 0.15s;
+    vertical-align: top;
+
+  }
+  .sign-up-button:hover{
+    box-shadow:5px 5px 10px rgba(0,0,0,0.15);
+  }  
 </style>
+</head>
+  <body>
+  <button class="uber-button">
+    Request now
+  </button>
+  <button class="cart-button">
+    Add to Cart
+  </button>
+  <button class="sign-up-button">
+    Sign up
+  </button>
+    </body>
+</html>
 
 
-<button class="uber-button">
-  Request now
-</button>
 
-<button class="cart-button">
-  Add to Cart
-</button>
+ 
 
  
 
